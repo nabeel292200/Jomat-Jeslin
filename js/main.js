@@ -1,16 +1,16 @@
-/* Qubool Hai — Nikah invitation template (Zetron Tech) — interactions */
+/* Wedding invitation template (Zetron Tech) — interactions */
 (function () {
   'use strict';
 
   // ---- Settings -----------------------------------------------------------
   // Couple, as shown in the WhatsApp RSVP message.
-  var COUPLE = 'Amreen & Faisal';
+  var COUPLE = 'Jomat & Jeslin';
   // WhatsApp number that receives RSVPs, digits only with country code (e.g. '919876543210').
   // Leave empty to let the guest pick the chat in WhatsApp themselves.
-  var RSVP_WHATSAPP = '918075988090';
+  var RSVP_WHATSAPP = '919961992388';
   // The moment the countdown counts down to (the Nikah), in IST.
-  var NIKAH_AT = new Date('2027-12-24T20:00:00+05:30');
-  var NIKAH_LABEL = '24 Dec 2027';
+  var NIKAH_AT = new Date('2027-01-11T11:00:00+05:30');
+  var NIKAH_LABEL = '11 Jan 2027';
   // DEMO TEMPLATE: both are empty, so an RSVP is never stored anywhere — the form
   // simply runs through to the thank-you. To collect real RSVPs, point these at your
   // own Supabase table (insert-only; read back on /dashboard with the passcode).
@@ -435,9 +435,9 @@
       var yes = form.attending.value === 'yes';
       var guests = yes ? parseInt(form.guests.value, 10) || 1 : null;
       var msg = form.message.value.trim();
-      var text = 'Assalamu Alaikum! RSVP for the Nikah of ' + COUPLE + ' (' + NIKAH_LABEL + ')\n' +
+      var text = 'Hello! RSVP for the wedding of ' + COUPLE + ' (' + NIKAH_LABEL + ')\n' +
         'Name: ' + name + '\n' +
-        'Attending: ' + (yes ? 'Yes, In sha Allah' : 'Regretfully, no') + '\n' +
+        'Attending: ' + (yes ? 'Yes, God willing' : 'Regretfully, no') + '\n' +
         (yes ? 'Guests: ' + form.guests.value + '\n' : '') +
         (msg ? 'Message: ' + msg : '');
 
@@ -450,7 +450,7 @@
         waLink.href = 'https://wa.me/' + RSVP_WHATSAPP + '?text=' + encodeURIComponent(text);
         thanksMsg.textContent = yes
           ? 'We look forward to celebrating with you, ' + name + '.'
-          : 'You will be missed, ' + name + ' — please keep us in your duas.';
+          : 'You will be missed, ' + name + ' — please keep us in your prayers.';
         form.hidden = true;
         thanks.hidden = false;
       }).catch(function () {

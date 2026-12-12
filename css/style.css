@@ -760,3 +760,12 @@ a { color: inherit; }
 .ff__with { font-family: var(--hand); font-size: 7.4cqw; line-height: 1.1; color: #ecd2a2; margin: .6cqw 0 -.6cqw; }
 .ff__with + .ff__name { margin-top: 0; }
 .ff__rel { font-family: var(--serif); font-style: italic; font-size: 3.6cqw; line-height: 1.3; color: #e9cfc4; margin-top: .6cqw; }
+
+/* ---------- Our little story (new client section; reuses the template's tokens) ---------- */
+.story { text-align: center; }
+.story__pair { display: flex; justify-content: center; gap: 5vw; margin: 4px auto 18px; max-width: 420px; }
+.story__pair figure { margin: 0; flex: 1; }
+.story__pair img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 25%; border-radius: 50% 50% 14px 14px / 38% 38% 14px 14px; border: 3px solid #fff6ec; box-shadow: 0 6px 20px rgba(120, 60, 50, .25); }
+.story__pair figcaption { margin-top: 8px; font-family: var(--display); font-weight: 700; font-size: clamp(15px, 4.4vw, 20px); color: var(--maroon); }
+.story__photo { display: block; width: min(86%, 420px); aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 30%; margin: 0 auto; border-radius: 200px 200px 16px 16px; border: 3px solid #fff6ec; box-shadow: 0 8px 26px rgba(120, 60, 50, .28); }
+.story__text { max-width: 440px; margin: 20px auto 0; padding: 0 22px; font-family: var(--serif); font-style: italic; font-size: clamp(15px, 4.1vw, 18px); line-height: 1.65; color: var(--ink); }
