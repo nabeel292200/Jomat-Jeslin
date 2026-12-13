@@ -761,7 +761,6 @@ a { color: inherit; }
 .ff__with { font-family: var(--hand); font-size: 7.4cqw; line-height: 1.1; color: #ecd2a2; margin: .6cqw 0 -.6cqw; }
 .ff__with + .ff__name { margin-top: 0; }
 .ff__rel { font-family: var(--serif); font-style: italic; font-size: 3.6cqw; line-height: 1.3; color: #e9cfc4; margin-top: .6cqw; }
-.ff__love { font-family: var(--serif); font-style: italic; font-size: 3cqw; line-height: 1.35; color: #e9cfc4; margin-top: 3cqw; opacity: .9; }
 
 /* ---------- Our little story (new client section; reuses the template's tokens) ---------- */
 .story { text-align: center; }
